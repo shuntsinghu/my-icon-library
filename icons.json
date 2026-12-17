@@ -1,0 +1,54 @@
+{
+  "name": "我的图标库",
+  "description": "常用软件和文件图标。Icons by Icons8 - https://icons8.com/",
+  "icons": [
+    {
+      "name": "ChatGPT",
+      "url": "https://img.icons8.com/color/96/chatgpt.png"
+    },
+    {
+      "name": "Chrome",
+      "url": "https://img.icons8.com/color/96/chrome.png"
+    },
+    {
+      "name": "Edge",
+      "url": "https://img.icons8.com/color/96/ms-edge.png"
+    },
+    {
+      "name": "VS Code",
+      "url": "https://img.icons8.com/color/96/visual-studio-code-2019.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://img.icons8.com/color/96/github.png"
+    },
+    {
+      "name": "Folder",
+      "url": "https://img.icons8.com/color/96/folder-invoices.png"
+    },
+    {
+      "name": "Markdown (.md)",
+      "url": "https://img.icons8.com/color/96/markdown.png"
+    },
+    {
+      "name": "Microsoft Word",
+      "url": "https://img.icons8.com/color/96/microsoft-word-2019.png"
+    },
+    {
+      "name": "Excel",
+      "url": "https://img.icons8.com/color/96/microsoft-excel-2019.png"
+    },
+    {
+      "name": "PowerPoint",
+      "url": "https://img.icons8.com/color/96/microsoft-powerpoint-2019.png"
+    },
+    {
+      "name": "PDF",
+      "url": "https://img.icons8.com/color/96/pdf.png"
+    },
+    {
+      "name": "ZIP",
+      "url": "https://img.icons8.com/color/96/zip.png"
+    }
+  ]
+}
