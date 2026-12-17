@@ -1,54 +1,54 @@
 {
   "name": "我的图标库",
-  "description": "常用软件和文件图标。Icons by Icons8 - https://icons8.com/",
+  "description": "常用软件和文件图标。订阅中的 12 张 PNG 来自 Tabler Icons（MIT）https://github.com/tabler/tabler-icons",
   "icons": [
     {
       "name": "ChatGPT",
-      "url": "https://img.icons8.com/color/96/chatgpt.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/chatgpt.png"
     },
     {
       "name": "Chrome",
-      "url": "https://img.icons8.com/color/96/chrome.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/chrome.png"
     },
     {
       "name": "Edge",
-      "url": "https://img.icons8.com/color/96/ms-edge.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/edge.png"
     },
     {
       "name": "VS Code",
-      "url": "https://img.icons8.com/color/96/visual-studio-code-2019.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/vscode.png"
     },
     {
       "name": "GitHub",
-      "url": "https://img.icons8.com/color/96/github.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/github.png"
     },
     {
       "name": "Folder",
-      "url": "https://img.icons8.com/color/96/folder-invoices.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/folder.png"
     },
     {
       "name": "Markdown (.md)",
-      "url": "https://img.icons8.com/color/96/markdown.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/markdown.png"
     },
     {
       "name": "Microsoft Word",
-      "url": "https://img.icons8.com/color/96/microsoft-word-2019.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/word.png"
     },
     {
       "name": "Excel",
-      "url": "https://img.icons8.com/color/96/microsoft-excel-2019.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/excel.png"
     },
     {
       "name": "PowerPoint",
-      "url": "https://img.icons8.com/color/96/microsoft-powerpoint-2019.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/powerpoint.png"
     },
     {
       "name": "PDF",
-      "url": "https://img.icons8.com/color/96/pdf.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/pdf.png"
     },
     {
       "name": "ZIP",
-      "url": "https://img.icons8.com/color/96/zip.png"
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/zip.png"
     }
   ]
 }
