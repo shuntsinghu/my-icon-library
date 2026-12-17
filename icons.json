@@ -49,6 +49,54 @@
     {
       "name": "ZIP",
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/zip.png"
+    },
+    {
+      "name": "AI Search",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/AISearch.ico"
+    },
+    {
+      "name": "ChatGPT (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/ChatGPT.ico"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Claude.ico"
+    },
+    {
+      "name": "Doubao",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Doubao.ico"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Gemini.ico"
+    },
+    {
+      "name": "Grok",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Grok.ico"
+    },
+    {
+      "name": "NotebookLM",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/NotebooLM.ico"
+    },
+    {
+      "name": "Qwen",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Qwen.ico"
+    },
+    {
+      "name": "Search",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Search.ico"
+    },
+    {
+      "name": "Yuanbao",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Yuanbao.ico"
+    },
+    {
+      "name": "ChatGLM",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/chatGLM.ico"
+    },
+    {
+      "name": "Markdown (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/markdown.ico"
     }
   ]
 }
