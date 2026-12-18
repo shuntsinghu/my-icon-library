@@ -101,6 +101,66 @@
     {
       "name": "Word (.docx)",
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/docx.png"
+    },
+    {
+      "name": "Computer (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Computer.ico"
+    },
+    {
+      "name": "Desktop (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Desktop.ico"
+    },
+    {
+      "name": "Download (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Download.ico"
+    },
+    {
+      "name": "Folder (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Folder.ico"
+    },
+    {
+      "name": "FolderCyan (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/FolderCyan.ico"
+    },
+    {
+      "name": "FolderGray (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/FolderGray.ico"
+    },
+    {
+      "name": "imageres_1040 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/imageres_1040.ico"
+    },
+    {
+      "name": "imageres_110 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/imageres_110.ico"
+    },
+    {
+      "name": "imageres_5325 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/imageres_5325.ico"
+    },
+    {
+      "name": "shell32_231 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/shell32_231.ico"
+    },
+    {
+      "name": "shell32_236 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/shell32_236.ico"
+    },
+    {
+      "name": "shell32_35 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/shell32_35.ico"
+    },
+    {
+      "name": "shell32_44 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/shell32_44.ico"
+    },
+    {
+      "name": "shell32_51380 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/shell32_51380.ico"
+    },
+    {
+      "name": "shell32_51586 (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/shell32_51586.ico"
     }
   ]
 }
