@@ -91,10 +91,6 @@
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/chatGLM.ico"
     },
     {
-      "name": "Markdown (ICO)",
-      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/markdown.ico"
-    },
-    {
       "name": "Word (.docx)",
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/docx.png"
     },
@@ -161,6 +157,10 @@
     {
       "name": "Markdown-black",
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Markdown-black.png"
+    },
+    {
+      "name": "Markdown (ICO)",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Markdown.ico"
     }
   ]
 }
