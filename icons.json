@@ -161,6 +161,18 @@
     {
       "name": "Markdown (ICO)",
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Markdown.ico"
+    },
+    {
+      "name": "Markdown-blue",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Markdown-blue.svg"
+    },
+    {
+      "name": "Markdown-color",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Markdown-color.svg"
+    },
+    {
+      "name": "Markdown-purple",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Markdown-purple.svg"
     }
   ]
 }
