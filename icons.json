@@ -27,10 +27,6 @@
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/folder.png"
     },
     {
-      "name": "Markdown (.md)",
-      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/markdown.png"
-    },
-    {
       "name": "Microsoft Word",
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/word.png"
     },
@@ -161,6 +157,10 @@
     {
       "name": "shell32_51586 (ICO)",
       "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/shell32_51586.ico"
+    },
+    {
+      "name": "Markdown-black",
+      "url": "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/refs/heads/main/icons/Markdown-black.png"
     }
   ]
 }
