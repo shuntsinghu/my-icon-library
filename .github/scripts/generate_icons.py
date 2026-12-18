@@ -1,4 +1,4 @@
-"""Synchronize the subscription manifest with the PNG and ICO files in icons/."""
+"""Synchronize the subscription manifest with the PNG, ICO, and SVG files in icons/."""
 
 import json
 from pathlib import Path, PurePosixPath
@@ -10,7 +10,7 @@ RAW_ROOTS = (
     RAW_ROOT,
     "https://raw.githubusercontent.com/shuntsinghu/my-icon-library/main/",
 )
-IMAGE_EXTENSIONS = {".png", ".ico"}
+IMAGE_EXTENSIONS = {".png", ".ico", ".svg"}
 
 
 def managed_image_path(url):
