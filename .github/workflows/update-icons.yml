@@ -1,0 +1,56 @@
+name: Update icon subscription
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'icons/**'
+      - 'icons.json'
+      - '.github/scripts/generate_icons.py'
+      - '.github/workflows/update-icons.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icon-subscription-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+
+      - name: Generate and publish icons.json
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3; do
+            # Read the latest files if another upload arrived while this job was queued.
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            python3 .github/scripts/generate_icons.py
+
+            if git diff --quiet -- icons.json; then
+              exit 0
+            fi
+
+            git add icons.json
+            git commit -m "Update icon subscription"
+
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 2
+          done
+
+          echo "Could not publish the icon subscription after three attempts." >&2
+          exit 1
